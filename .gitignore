@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local config
+local.properties
+.gradle/
+.idea/
+
+# Log & temp
+*.log
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Android Studio
+.idea/
+*.ipr
+*.iws
+*.iml
